@@ -8,10 +8,10 @@
 |Anwesenheitstool||||JA|
 
 
-| Detailaufgaben |Verantwortliche | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
+| Detailaufgaben |Issue | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
-| Nutzerfilter in Urlaubsansicht | ELAN | 12-2019| | NEIN |
-| Personen aus Intranet austragen | ELAN | 12-2019| | NEIN |
+| Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
+| Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| | NEIN |
 
 
 
