@@ -1,3 +1,4 @@
+## Gesamtaufgaben
 
 | Aufgabenbeschreibung  |Verantwortliche | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
@@ -8,7 +9,8 @@
 |Anwesenheitstool||||JA|
 
 
-| Detailaufgaben |Issue | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
+## Detailaufgaben/Tickets
+| Beschreibung |Issue | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
 | Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| | NEIN |
