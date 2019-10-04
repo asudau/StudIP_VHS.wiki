@@ -1,5 +1,5 @@
 
-| Aufgabenbeschreibung  |Verantwortliche | Fertigstellung voraussichtl. bis | Erledigt | Externe Beauftragung erforderlich |
+| Aufgabenbeschreibung  |Verantwortliche | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
 | Stud.IP Update auf 4.x | ELAN | 01-2020| | NEIN |
 |Intranet-Dozenten|ELAN, kvhs Ammerland|?||NEIN|
