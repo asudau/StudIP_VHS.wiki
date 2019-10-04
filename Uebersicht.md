@@ -2,7 +2,7 @@
 
 | Aufgabenbeschreibung  |Verantwortliche | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
-| Stud.IP Update auf 4.x | ELAN | 02-2020| | NEIN |
+| Stud.IP Update auf 4.x | ELAN | 03-2020| | NEIN |
 |Intranet-Dozenten|ELAN (Umsetzung), kvhs Ammerland (Tests und Anforderungen)|?||NEIN|
 |Intranet für alle Standorte| Standorte (Anforderungen), ELAN (Konfiguration)| |NEIN|
 |Kuferanbindung|wird individuell geprüft||||
