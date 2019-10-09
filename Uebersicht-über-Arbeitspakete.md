@@ -15,6 +15,7 @@
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
 | Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| | NEIN |
 | Einzelne Urlaubstage | [#50](https://github.com/asudau/StudIP_VHS/issues/50) | 11-2019 | | NEIN |
+| Studierendenansicht der Veranstaltungen | [#51](https://github.com/asudau/StudIP_VHS/issues/51) | Stud.IP Update | | NEIN |
 
 
 
