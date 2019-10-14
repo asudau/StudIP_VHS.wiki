@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | Stud.IP Update auf 4.x | ELAN | 03-2020| | NEIN |
 |Intranet-Dozenten|ELAN (Umsetzung), kvhs Ammerland (Tests und Anforderungen)|?||NEIN|
+|Intranet-Teilnehmende|ELAN (Umsetzung), kvhs Ammerland (Tests und Anforderungen)|?||NEIN|
 |Intranet für alle Standorte| Standorte (Anforderungen), ELAN (Konfiguration)| ||NEIN|
 |Kuferanbindung|wird individuell geprüft||||
 |Anwesenheitstool||||JA|
