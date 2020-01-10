@@ -16,7 +16,7 @@
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
 | Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| | NEIN |
 | Studierendenansicht der Veranstaltungen | [#51](https://github.com/asudau/StudIP_VHS/issues/51) | Stud.IP Update | | NEIN |
-| Intranet für kvhs Wesermarsch | [#58](https://github.com/asudau/StudIP_VHS/issues/58) | derzeit offenbar pausiert |  | NEIN |
+| Intranet für kvhs Wesermarsch | [#58](https://github.com/asudau/StudIP_VHS/issues/58) | derzeit offenbar pausiert? |  | NEIN |
 | Übersichtsreiter verschwindet | [#56](https://github.com/asudau/StudIP_VHS/issues/56) | 11-2019 |  | NEIN |
 | Erweiterte Nutzerverwaltung | [#59](https://github.com/asudau/StudIP_VHS/issues/59) | 12-2019 |  | NEIN |
 | TeilnehmerInnen Aktivitäten | [#61](https://github.com/asudau/StudIP_VHS/issues/61) | 12-2019 |  | NEIN |
