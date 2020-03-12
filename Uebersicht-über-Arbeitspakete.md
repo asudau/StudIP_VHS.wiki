@@ -2,12 +2,12 @@
 
 | Aufgabenbeschreibung  |Verantwortliche | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
-| Stud.IP Update auf 4.x | ELAN | 03-2020| eL4-12/19, Ammerland-01/20, Papenburg-02/20, Wesermarsch-02/20, Wilhelmshaven-03/20, Friesland-Wittmund-03/20 | NEIN |
 |Intranet-Dozenten|ELAN (Umsetzung), kvhs Ammerland (Tests und Anforderungen)|?||NEIN|
 |Intranet-Teilnehmende|ELAN (Umsetzung), kvhs Ammerland (Tests und Anforderungen)|?||NEIN|
 |Intranet für alle Standorte| Standorte (Anforderungen), ELAN (Konfiguration)| ||NEIN|
 |Kuferanbindung|wird individuell geprüft||||
 |Anwesenheitstool||||JA|
+| Stud.IP Update auf 4.x | ELAN | 03-2020| eL4-12/19, Ammerland-01/20, Papenburg-02/20, Wesermarsch-02/20, Wilhelmshaven-03/20, Friesland-Wittmund-03/20 | NEIN |
 
 
 ## Detailaufgaben/Tickets
