@@ -13,6 +13,7 @@
 ## Detailaufgaben/Tickets
 | Beschreibung |Issue | vsl. erledigt bis | Erledigt | Externe Beauftragung erforderlich |
 |---|---|---|---|---|
+| In Kufer gelöschte Kurse erhalten | [#69](https://github.com/asudau/StudIP_VHS/issues/69) | 04-2020| | NEIN |
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
 | Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| 02-2020 | NEIN |
 | Studierendenansicht der Veranstaltungen | [#51](https://github.com/asudau/StudIP_VHS/issues/51) | Stud.IP Update | | NEIN |
