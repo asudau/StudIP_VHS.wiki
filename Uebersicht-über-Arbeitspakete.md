@@ -17,12 +17,12 @@
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
 | Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| 02-2020 | NEIN |
 | Studierendenansicht der Veranstaltungen | [#51](https://github.com/asudau/StudIP_VHS/issues/51) | 07-2020 | | NEIN |
-| Veranstaltungen sollen wieder Kurse heißen (Header) | [#](https://github.com/asudau/StudIP_VHS/issues/) | 07-2020 | | NEIN |
-| Dateidownloads werden derzeit falsch benannt (sendfile) | [#](https://github.com/asudau/StudIP_VHS/issues/) | 07-2020 | | NEIN |
-| Nutzerprofile können nicht aus der Veranstaltungsübersicht aufgerufen werden | [#](https://github.com/asudau/StudIP_VHS/issues/) | 07-2020 | | NEIN |
-| Klick auf Teilnehmende in TN Liste wirft Fehler | [#](https://github.com/asudau/StudIP_VHS/issues/) | 07-2020 | | NEIN |
-| Dateien und Planer aus Hauptnavigation raus | [#](https://github.com/asudau/StudIP_VHS/issues/) | 07-2020 | | NEIN |
-| Basic-template für Intranetbereich von Fachbereichen | [#](https://github.com/asudau/StudIP_VHS/issues/) | 06-2020 | | NEIN |
+| Veranstaltungen sollen wieder Kurse heißen (Header) | [#70](https://github.com/asudau/StudIP_VHS/issues/70) | 07-2020 | | NEIN |
+| Dateidownloads werden derzeit falsch benannt (sendfile) | [#71](https://github.com/asudau/StudIP_VHS/issues/71) | 07-2020 | | NEIN |
+| Nutzerprofile können nicht aus der Veranstaltungsübersicht aufgerufen werden | [#72](https://github.com/asudau/StudIP_VHS/issues/72) | 07-2020 | | NEIN |
+| Klick auf Teilnehmende in TN Liste wirft Fehler | [#73](https://github.com/asudau/StudIP_VHS/issues/73) | 07-2020 | | NEIN |
+| Dateien und Planer aus Hauptnavigation raus | [#74](https://github.com/asudau/StudIP_VHS/issues/74) | 07-2020 | | NEIN |
+| Basic-template für Intranetbereich von Fachbereichen | [#75](https://github.com/asudau/StudIP_VHS/issues/75) | 06-2020 | | NEIN |
 | Intranet für kvhs Wesermarsch | [#58](https://github.com/asudau/StudIP_VHS/issues/58) | derzeit offenbar pausiert? |  | NEIN |
 | Übersichtsreiter verschwindet | [#56](https://github.com/asudau/StudIP_VHS/issues/56) | 11-2019 |  | NEIN |
 | Erweiterte Nutzerverwaltung | [#59](https://github.com/asudau/StudIP_VHS/issues/59) | 12-2019 |  | NEIN |
