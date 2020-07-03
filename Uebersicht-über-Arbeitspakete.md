@@ -15,12 +15,8 @@
 |---|---|---|---|---|
 | In Kufer gelöschte Kurse erhalten | [#69](https://github.com/asudau/StudIP_VHS/issues/69) | 04-2020| | NEIN |
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
-| Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| 02-2020 | NEIN |
 | Studierendenansicht der Veranstaltungen | [#51](https://github.com/asudau/StudIP_VHS/issues/51) | 07-2020 | | NEIN |
 | Veranstaltungen sollen wieder Kurse heißen (Header) | [#70](https://github.com/asudau/StudIP_VHS/issues/70) | 07-2020 | | NEIN |
-| Dateidownloads werden derzeit falsch benannt (sendfile) | [#71](https://github.com/asudau/StudIP_VHS/issues/71) | 07-2020 | | NEIN |
-| Nutzerprofile können nicht aus der Veranstaltungsübersicht aufgerufen werden | [#72](https://github.com/asudau/StudIP_VHS/issues/72) | 07-2020 | | NEIN |
-| Klick auf Teilnehmende in TN Liste wirft Fehler | [#73](https://github.com/asudau/StudIP_VHS/issues/73) | 07-2020 | | NEIN |
 | Dateien und Planer aus Hauptnavigation raus | [#74](https://github.com/asudau/StudIP_VHS/issues/74) | 07-2020 | | NEIN |
 | Basic-template für Intranetbereich von Fachbereichen | [#75](https://github.com/asudau/StudIP_VHS/issues/75) | 06-2020 | | NEIN |
 | Intranet für kvhs Wesermarsch | [#58](https://github.com/asudau/StudIP_VHS/issues/58) | derzeit offenbar pausiert? |  | NEIN |
@@ -28,6 +24,10 @@
 | Erweiterte Nutzerverwaltung | [#59](https://github.com/asudau/StudIP_VHS/issues/59) | 12-2019 |  | NEIN |
 | TeilnehmerInnen Aktivitäten | [#61](https://github.com/asudau/StudIP_VHS/issues/61) | 12-2019 |  | NEIN |
 | Badges für absolvierte Courseware | [#60](https://github.com/asudau/StudIP_VHS/issues/60) | 02-2020 |  | NEIN |
+| Dateidownloads werden derzeit falsch benannt (sendfile) | [#71](https://github.com/asudau/StudIP_VHS/issues/71) | 07-2020 | 07-2020 | NEIN |
+| Klick auf Teilnehmende in TN Liste wirft Fehler | [#73](https://github.com/asudau/StudIP_VHS/issues/73) | 07-2020 | 06-2020 | NEIN |
+| Nutzerprofile können nicht aus der Veranstaltungsübersicht aufgerufen werden | [#72](https://github.com/asudau/StudIP_VHS/issues/72) | 07-2020 | 07-2020 | NEIN |
+| Personen aus Intranet austragen | [#49](https://github.com/asudau/StudIP_VHS/issues/49) | 12-2019| 02-2020 | NEIN |
 | Feedback Knopf austauschen gegen eL4 Video | [#57](https://github.com/asudau/StudIP_VHS/issues/57) | 11-2019 | 12.11.2019 | NEIN |
 | Einzelne Urlaubstage | [#50](https://github.com/asudau/StudIP_VHS/issues/50) | 11-2019 | 29.10.2019 | NEIN |
 | Person per Klick in mehr als 10 Intranet-Veranstaltungen eintragen | [#52](https://github.com/asudau/StudIP_VHS/issues/52) | 11-2019 | 10.10.2019 | NEIN |
