@@ -36,7 +36,7 @@
 ## Sonstiges
 
 | Gegenstand | Beteiligte| Leistung  | Aufwand |
-|---|---|---|
+|---|---|---|---|
 | BigblueButton Server  | ELAN Mitarbeiter | Support und Updates, Einrichtung zusätzlicher Accounts | 1 PT |
 | OpenCast Server | ELAN Mitarbeiter | Update des Servers, Update der StudIP Plugins und Konfiguration | 2PT |
 | Update und Umzug des Dateisystems der StudIP Installationen | ELAN Mitarbeiter | 1/2 PT |
