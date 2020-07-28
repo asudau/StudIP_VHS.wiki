@@ -20,6 +20,7 @@
 | Erweiterte Nutzerverwaltung | [#59](https://github.com/asudau/StudIP_VHS/issues/59) | 12-2019 |  | NEIN |
 | TeilnehmerInnen Aktivitäten | [#61](https://github.com/asudau/StudIP_VHS/issues/61) | 12-2019 |  | NEIN |
 | Badges für absolvierte Courseware | [#60](https://github.com/asudau/StudIP_VHS/issues/60) | 02-2020 |  | NEIN |
+| Geburtstage der letzten zwei Tage auch anzeigen | [#83](https://github.com/asudau/StudIP_VHS/issues/73) | 08-2020 |  | NEIN |
 | Zugriff auf OER Bibliothek | [#84](https://github.com/asudau/StudIP_VHS/issues/84) | nur bedingt leistbar | | NEIN |
 | Basic-template für Intranetbereich von Fachbereichen | [#75](https://github.com/asudau/StudIP_VHS/issues/75) | 06-2020 | 07-2020 | NEIN |
 | Studierendenansicht der Veranstaltungen | [#51](https://github.com/asudau/StudIP_VHS/issues/51) | 07-2020 | 07-2020 | NEIN |
