@@ -20,7 +20,8 @@
 | Erweiterte Nutzerverwaltung | [#59](https://github.com/asudau/StudIP_VHS/issues/59) | 12-2019 |  | NEIN |
 | TeilnehmerInnen Aktivitäten | [#61](https://github.com/asudau/StudIP_VHS/issues/61) | 12-2019 |  | NEIN |
 | Badges für absolvierte Courseware | [#60](https://github.com/asudau/StudIP_VHS/issues/60) | 02-2020 |  | NEIN |
-| Geburtstage der letzten zwei Tage auch anzeigen | [#83](https://github.com/asudau/StudIP_VHS/issues/73) | 08-2020 |  | NEIN |
+| Zuletzt besuchte Kurse statt 3, 5 anzeigen | [#86](https://github.com/asudau/StudIP_VHS/issues/86) | 08-2020 |  | NEIN |
+| Geburtstage der letzten zwei Tage auch anzeigen | [#83](https://github.com/asudau/StudIP_VHS/issues/83) | 11-2020 | 11-2020 | NEIN |
 | Administratoren sollen Nutzerverwaltung der Intranets nutzen können | [#77](https://github.com/asudau/StudIP_VHS/issues/77) | 08-2020 | 08-2020 | NEIN |
 | Individualisierbare Knöpfe für Standard-Template | [#78](https://github.com/asudau/StudIP_VHS/issues/78) | 08-2020 | 08-2020 | NEIN |
 | Zugriff auf OER Bibliothek | [#84](https://github.com/asudau/StudIP_VHS/issues/84) | nur bedingt leistbar | | NEIN |
