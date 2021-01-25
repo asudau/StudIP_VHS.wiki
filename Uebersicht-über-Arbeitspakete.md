@@ -17,9 +17,9 @@
 | Nutzerfilter in Urlaubsansicht | [#46](https://github.com/asudau/StudIP_VHS/issues/46) | 12-2019| | NEIN |
 | Intranet für kvhs Wesermarsch | [#58](https://github.com/asudau/StudIP_VHS/issues/58) | derzeit offenbar pausiert? |  | NEIN |
 | Übersichtsreiter verschwindet | [#56](https://github.com/asudau/StudIP_VHS/issues/56) | 11-2019 |  | NEIN |
-| Erweiterte Nutzerverwaltung | [#59](https://github.com/asudau/StudIP_VHS/issues/59) | 12-2019 |  | NEIN |
 | TeilnehmerInnen Aktivitäten | [#61](https://github.com/asudau/StudIP_VHS/issues/61) | 12-2019 |  | NEIN |
 | Badges für absolvierte Courseware | [#60](https://github.com/asudau/StudIP_VHS/issues/60) | 02-2020 |  | NEIN |
+| Erweiterte Nutzerverwaltung reparieren und für KVHS Wesermarsch einrichten|  | 01-2021 | 01-2021 | NEIN |
 | Zuletzt besuchte Kurse statt 3, 5 anzeigen | [#86](https://github.com/asudau/StudIP_VHS/issues/86) | 11-2020 | 11-2020 | NEIN |
 | Geburtstage der letzten zwei Tage auch anzeigen | [#83](https://github.com/asudau/StudIP_VHS/issues/83) | 08-2020 | 11-2020 | NEIN |
 | Administratoren sollen Nutzerverwaltung der Intranets nutzen können | [#77](https://github.com/asudau/StudIP_VHS/issues/77) | 08-2020 | 08-2020 | NEIN |
